@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #0f172a;
+}
+
+/* React Flow Visual Customizations */
+.react-flow__node {
+  border-radius: 8px !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+}
+
+.react-flow__handle {
+  background: #38bdf8 !important;
+  border: 1px solid #0f172a !important;
+}
+
+.react-flow__edge-path {
+  stroke: #475569 !important;
+  stroke-width: 2px !important;
+}
+
+.react-flow__controls-button {
+  background: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-bottom: 1px solid #334155 !important;
+}

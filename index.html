@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Pragati Acharya — Frontend Developer, Python Programmer & B.Tech CSE Student at Global Institute of Technology, Jaipur"/>
+  <meta name="keywords" content="Pragati Acharya, Frontend Developer, Python, Portfolio, B.Tech, Jaipur, GitHub"/>
+  <meta name="author" content="Pragati Acharya"/>
+  <title>Pragati Acharya — Frontend Developer & B.Tech CSE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="cursor-active">
+
+  <!-- DYNAMIC AURORA GLOWS -->
+  <div class="aurora-container">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+  </div>
+
+  <!-- MATRIX RAIN OVERLAY FOR EASTER EGG -->
+  <canvas id="matrixCanvas"></canvas>
+
+  <!-- CUSTOM MOUSE CURSORS -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- CUSTOM LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <div class="loader-logo">PA</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Loading advanced environment...</p>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="navLogo">Pragati<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#terminal" class="nav-link">Terminal</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#internship" class="nav-link">Internship</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#quiz" class="nav-link">Riddle</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="ri-moon-line" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="section hero" id="home">
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="container hero-layout-container">
+      <div class="hero-content">
+        <div class="hero-badge" id="heroBadge">
+          <span class="badge-dot"></span>
+          Open to internships &amp; opportunities
+        </div>
+
+        <h1 class="hero-title" id="heroTitle">
+          Hi, I'm <span class="gradient-text">Pragati Acharya</span>
+        </h1>
+
+        <div class="hero-subtitle" id="heroSubtitle">
+          I'm a <span class="typed-text" id="typedText"></span><span class="typed-cursor">|</span>
+        </div>
+
+        <p class="hero-desc" id="heroDesc">
+          B.Tech CSE student at <strong>Global Institute of Technology, Jaipur</strong> with a
+          <strong>9.98 SGPA</strong>. Frontend Developer Intern at QuadNite Systems.
+          Hackathon participant. Python builder. Passionate about creating things that matter.
+        </p>
+
+        <div class="hero-buttons" id="heroButtons">
+          <a href="#projects" class="btn btn-primary" id="btnProjects">
+            <i class="ri-eye-line"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-secondary" id="btnContact">
+            <i class="ri-mail-line"></i> Contact Me
+          </a>
+          <a href="assets/Pragati_Resume.pdf" class="btn btn-ghost" id="btnResume" download>
+            <i class="ri-download-line"></i> Resume
+          </a>
+        </div>
+
+        <div class="hero-stats" id="heroStats">
+          <div class="stat-item">
+            <span class="stat-num">9.98</span>
+            <span class="stat-label">SGPA Sem 1</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">5+</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Hackathons</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">91.96</span>
+            <span class="stat-label">JEE Percentile</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROFILE IMAGE -->
+      <div class="hero-image-wrap" id="heroImageWrap">
+        <div class="hero-image-ring ring-1"></div>
+        <div class="hero-image-ring ring-2"></div>
+        <div class="hero-image-container">
+          <img src="assets/images/profile.jpg" alt="Pragati Acharya" class="hero-photo" id="heroPhoto"/>
+        </div>
+        <div class="float-badge fb-1" id="badgeHtml"><i class="ri-html5-line" style="color: #e34f26;"></i> HTML</div>
+        <div class="float-badge fb-2" id="badgeCss"><i class="ri-css3-line" style="color: #1572b6;"></i> CSS</div>
+        <div class="float-badge fb-3" id="badgeJs"><i class="ri-javascript-line" style="color: #f7df1e;"></i> JavaScript</div>
+        <div class="float-badge fb-4" id="badgePython"><i class="ri-code-s-slash-line" style="color: #3776ab;"></i> Python</div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" id="scrollIndicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE TERMINAL SECTION -->
+  <section class="section terminal-section" id="terminal">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i class="ri-terminal-line"></i> Play Sandbox</span>
+        <h2 class="section-title">Developer <span class="gradient-text">Console</span></h2>
+      </div>
+
+      <div class="terminal-wrapper reveal" id="terminalWrapper">
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="terminal-dot-ctrl dot-close"></span>
+              <span class="terminal-dot-ctrl dot-minimize"></span>
+              <span class="terminal-dot-ctrl dot-expand"></span>
+            </div>
+            <div class="terminal-title">pragati@git-jaipur: ~/portfolio</div>
+            <div style="width: 50px;"></div>
+          </div>
+          <div class="terminal-body" id="terminalBody">
+            <div class="terminal-line t-grey"># Pragati Acharya Developer Shell v1.0.0</div>
+            <div class="terminal-line t-grey"># Type 'help' to see list of available commands.</div>
+            <div class="terminal-line t-grey"># Try 'python pragati.py' for profile check.</div>
+            <div class="terminal-line"></div>
+            <div class="terminal-output" id="terminalOutput"></div>
+            <div class="terminal-prompt-line">
+              <span class="terminal-prompt">visitor@pragati:~$</span>
+              <div class="terminal-input-wrap">
+                <input type="text" class="terminal-input-field" id="terminalInput" autocomplete="off" spellcheck="false" aria-label="Terminal Input" />
+                <span class="terminal-cli-cursor" id="terminalCliCursor"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get to know me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-side reveal">
+          <div class="about-image-wrap">
+            <img src="assets/images/profile.jpg" alt="Pragati Acharya" class="about-photo" id="aboutPhoto"/>
+            <div class="about-image-bg"></div>
+          </div>
+          <div class="about-exp-card glass-card" id="aboutExpCard">
+            <span class="exp-num">9.98</span>
+            <span class="exp-label">SGPA Sem 1</span>
+          </div>
+          <div class="about-proj-card glass-card" id="aboutProjCard">
+            <i class="ri-trophy-line"></i>
+            <span>93.2% Class 12 CBSE</span>
+          </div>
+        </div>
+
+        <div class="about-text-side reveal">
+          <h3 class="about-heading" id="aboutHeading">
+            High Achiever. Builder.<br/>Aspiring Engineer.
+          </h3>
+          <p class="about-para">
+            I'm <strong>Pragati Acharya</strong>, a first-year B.Tech Computer Science Engineering
+            student at <strong>Global Institute of Technology, Jaipur</strong>. I scored a
+            <strong>9.98 SGPA</strong> in my very first semester — because I don't just study,
+            I understand.
+          </p>
+          <p class="about-para">
+            I completed a <strong>Frontend Developer Internship</strong> at QuadNite Systems
+            and a <strong>Python Programming Internship</strong> at CodeAlpha. I've built 5+
+            real projects — from a weather app with live location detection to a university
+            social networking platform. I've participated in <strong>4 hackathons</strong>
+            including Smart India Hackathon (SIH) and CodeFista 4.0.
+          </p>
+          <p class="about-para">
+            I cracked <strong>JEE Main 2025 with 91.96 percentile</strong>. Before engineering,
+            I was school topper with <strong>99 in Computer Science</strong> and 93.2% overall
+            in CBSE Class 12. The numbers speak — but the passion drives everything.
+          </p>
+
+          <div class="about-info-grid" id="aboutInfoGrid">
+            <div class="info-item">
+              <i class="ri-graduation-cap-line"></i>
+              <div>
+                <span class="info-label">Degree</span>
+                <span class="info-value">B.Tech — CSE (2025–2029)</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="ri-building-line"></i>
+              <div>
+                <span class="info-label">College</span>
+                <span class="info-value">Global Institute of Technology</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="ri-map-pin-line"></i>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-value">Jaipur, Rajasthan</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="ri-mail-line"></i>
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-value" id="copyEmail">pragatiacharya357@gmail.com</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="ri-global-line"></i>
+              <div>
+                <span class="info-label">Languages</span>
+                <span class="info-value">English, Hindi</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="ri-heart-line"></i>
+              <div>
+                <span class="info-label">Interests</span>
+                <span class="info-value">Frontend, Python, AI, UI/UX</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary" style="margin-top:2.5rem;" id="aboutContactBtn">
+            Let's Connect <i class="ri-arrow-right-line"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I work with</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Frontend -->
+        <div class="skill-category glass-card reveal" id="skillCatFrontend">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="ri-layout-line"></i></div>
+            <h3>Frontend Development</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-name"><i class="ri-html5-line" style="color: #e34f26;"></i> HTML5</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-name"><i class="ri-css3-line" style="color: #1572b6;"></i> CSS3</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-name"><i class="ri-javascript-line" style="color: #f7df1e;"></i> JavaScript</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-name"><i class="ri-smartphone-line"></i> Responsive Design</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Programming -->
+        <div class="skill-category glass-card reveal" id="skillCatProgramming">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="ri-code-s-slash-line"></i></div>
+            <h3>Programming &amp; Core</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-name"><i class="ri-code-line" style="color: #3776ab;"></i> Python</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-name"><i class="ri-code-line"></i> C / C++</span>
+                <span class="skill-pct">65%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-top">
+                <span class="skill-name"><i class="ri-database-line"></i> SQL</span>
+                <span class="skill-pct">65%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category glass-card reveal" id="skillCatTools">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="ri-tools-line"></i></div>
+            <h3>Tools &amp; Platforms</h3>
+          </div>
+          <div class="tools-grid">
+            <div class="tool-chip"><i class="ri-github-line"></i> GitHub</div>
+            <div class="tool-chip"><i class="ri-git-branch-line"></i> Git</div>
+            <div class="tool-chip"><i class="ri-terminal-line"></i> VS Code</div>
+            <div class="tool-chip"><i class="ri-global-line"></i> Chrome DevTools</div>
+            <div class="tool-chip"><i class="ri-layout-masonry-line"></i> Lovable (Vibe Coding)</div>
+            <div class="tool-chip"><i class="ri-stack-line"></i> GitHub Pages</div>
+            <div class="tool-chip"><i class="ri-linkedin-line"></i> LinkedIn</div>
+            <div class="tool-chip"><i class="ri-lightbulb-line"></i> Problem Solving</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+      </div>
+
+      <!-- FILTER TABS -->
+      <div class="projects-filter-row reveal">
+        <div class="filter-tabs" id="projectFilterTabs">
+          <button class="filter-tab active" data-filter="all">All</button>
+          <button class="filter-tab" data-filter="frontend">Frontend / UI</button>
+          <button class="filter-tab" data-filter="python">Python</button>
+          <button class="filter-tab" data-filter="games">Games / AI</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- University Hub -->
+        <div class="project-card glass-card reveal featured-card" data-category="frontend" id="projectUniHub">
+          <div class="project-featured-badge">⭐ Featured</div>
+          <div class="project-image">
+            <div class="project-img-placeholder uni"><i class="ri-community-line"></i></div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/pragatiacharya357-crypto" class="proj-link" target="_blank" aria-label="Github Repo"><i class="ri-github-line"></i></a>
+                <button class="proj-link view-details-btn" data-project="uni-hub" aria-label="View Details"><i class="ri-eye-line"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="proj-tag">Lovable</span>
+              <span class="proj-tag">UI Design</span>
+              <span class="proj-tag">GitHub</span>
+            </div>
+            <h3 class="project-title">University Hub</h3>
+            <p class="project-desc">
+              A university-centric social networking platform — think private campus-based
+              social media. Students can interact, share updates, and collaborate.
+            </p>
+            <ul class="project-features">
+              <li><i class="ri-check-line"></i> Campus social networking concept</li>
+              <li><i class="ri-check-line"></i> User-centric application design</li>
+              <li><i class="ri-check-line"></i> Published on GitHub</li>
+            </ul>
+            <div class="project-footer">
+              <button class="btn btn-sm btn-primary view-details-btn" data-project="uni-hub">
+                <i class="ri-information-line"></i> Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Weather App -->
+        <div class="project-card glass-card reveal" data-category="frontend" id="projectWeather">
+          <div class="project-image">
+            <div class="project-img-placeholder weather"><i class="ri-cloud-windy-line"></i></div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/pragatiacharya357-crypto" class="proj-link" target="_blank" aria-label="Github Repo"><i class="ri-github-line"></i></a>
+                <button class="proj-link view-details-btn" data-project="weather" aria-label="View Details"><i class="ri-eye-line"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="proj-tag">Mobile App</span>
+              <span class="proj-tag">Weather API</span>
+              <span class="proj-tag">Location</span>
+            </div>
+            <h3 class="project-title">Weather Forecast App</h3>
+            <p class="project-desc">
+              A real-time mobile weather application with automatic location detection.
+              Displays live weather, temperature, humidity, and forecasts.
+            </p>
+            <ul class="project-features">
+              <li><i class="ri-check-line"></i> Real-time location detection</li>
+              <li><i class="ri-check-line"></i> Live weather API integration</li>
+              <li><i class="ri-check-line"></i> Multi-day forecast display</li>
+            </ul>
+            <div class="project-footer">
+              <button class="btn btn-sm btn-primary view-details-btn" data-project="weather">
+                <i class="ri-information-line"></i> Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stock Tracker -->
+        <div class="project-card glass-card reveal" data-category="python" id="projectStock">
+          <div class="project-image">
+            <div class="project-img-placeholder stock"><i class="ri-stock-line"></i></div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/pragatiacharya357-crypto" class="proj-link" target="_blank" aria-label="Github Repo"><i class="ri-github-line"></i></a>
+                <button class="proj-link view-details-btn" data-project="stock" aria-label="View Details"><i class="ri-eye-line"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="proj-tag">Python</span>
+              <span class="proj-tag">File Handling</span>
+              <span class="proj-tag">Finance</span>
+            </div>
+            <h3 class="project-title">Stock Portfolio Tracker</h3>
+            <p class="project-desc">
+              A Python application for tracking stock investments. Users can add stocks,
+              track quantities, and calculate portfolio values.
+            </p>
+            <ul class="project-features">
+              <li><i class="ri-check-line"></i> Stock selection & quantity tracking</li>
+              <li><i class="ri-check-line"></i> Portfolio value calculation</li>
+              <li><i class="ri-check-line"></i> File export functionality</li>
+            </ul>
+            <div class="project-footer">
+              <button class="btn btn-sm btn-primary view-details-btn" data-project="stock">
+                <i class="ri-information-line"></i> Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hangman Game -->
+        <div class="project-card glass-card reveal" data-category="games" id="projectHangman">
+          <div class="project-image">
+            <div class="project-img-placeholder hangman"><i class="ri-gamepad-line"></i></div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/pragatiacharya357-crypto" class="proj-link" target="_blank" aria-label="Github Repo"><i class="ri-github-line"></i></a>
+                <button class="proj-link view-details-btn" data-project="hangman" aria-label="View Details"><i class="ri-eye-line"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="proj-tag">Python</span>
+              <span class="proj-tag">Game Dev</span>
+              <span class="proj-tag">Logic</span>
+            </div>
+            <h3 class="project-title">Hangman Game</h3>
+            <p class="project-desc">
+              Classic word-guessing game in Python. Random word selection, attempts count,
+              visual ASCII art of the hangman, and win/loss states.
+            </p>
+            <ul class="project-features">
+              <li><i class="ri-check-line"></i> Random word selection</li>
+              <li><i class="ri-check-line"></i> ASCII visual feedback</li>
+              <li><i class="ri-check-line"></i> Win / loss tracking logic</li>
+            </ul>
+            <div class="project-footer">
+              <button class="btn btn-sm btn-primary view-details-btn" data-project="hangman">
+                <i class="ri-information-line"></i> Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chatbot -->
+        <div class="project-card glass-card reveal" data-category="games" id="projectChatbot">
+          <div class="project-image">
+            <div class="project-img-placeholder chatbot"><i class="ri-robot-line"></i></div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/pragatiacharya357-crypto" class="proj-link" target="_blank" aria-label="Github Repo"><i class="ri-github-line"></i></a>
+                <button class="proj-link view-details-btn" data-project="chatbot" aria-label="View Details"><i class="ri-eye-line"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="proj-tag">Python</span>
+              <span class="proj-tag">AI/NLP</span>
+              <span class="proj-tag">Pattern Matching</span>
+            </div>
+            <h3 class="project-title">Basic Chatbot</h3>
+            <p class="project-desc">
+              A rule-based conversational chatbot built in Python. Uses pattern matching
+              and a knowledge base to respond to user queries naturally.
+            </p>
+            <ul class="project-features">
+              <li><i class="ri-check-line"></i> Pattern-based replies</li>
+              <li><i class="ri-check-line"></i> Clean terminal dialogue</li>
+              <li><i class="ri-check-line"></i> Expandable knowledge bases</li>
+            </ul>
+            <div class="project-footer">
+              <button class="btn btn-sm btn-primary view-details-btn" data-project="chatbot">
+                <i class="ri-information-line"></i> Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERNSHIP SECTION -->
+  <section class="section internship-section" id="internship">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Professional Experience</span>
+        <h2 class="section-title">My <span class="gradient-text">Internships</span></h2>
+      </div>
+
+      <div class="internships-row">
+        <!-- QuadNite -->
+        <div class="internship-block glass-card reveal" id="internQuadnite">
+          <div class="intern-header">
+            <div class="intern-logo"><i class="ri-building-4-line"></i></div>
+            <div>
+              <h3>QuadNite Systems</h3>
+              <span class="intern-role">Frontend Developer Intern</span>
+            </div>
+            <span class="internship-badge verified">✓ Verified</span>
+          </div>
+          <div class="intern-meta-row">
+            <span><i class="ri-calendar-line"></i> Jun 4 – Jun 18, 2026</span>
+            <span><i class="ri-map-pin-line"></i> Jaipur, Rajasthan</span>
+            <span><i class="ri-award-line"></i> ID: QNS26-153-ETE</span>
+          </div>
+          <ul class="intern-list">
+            <li><i class="ri-check-line"></i> Built responsive HTML pages from scratch</li>
+            <li><i class="ri-check-line"></i> Implemented CSS layouts, animations and transitions</li>
+            <li><i class="ri-check-line"></i> Wrote JavaScript for UI interactivity</li>
+            <li><i class="ri-check-line"></i> Developed real project user interfaces</li>
+            <li><i class="ri-check-line"></i> Worked in a professional team environment</li>
+          </ul>
+          <div class="intern-tags">
+            <span class="proj-tag">HTML</span><span class="proj-tag">CSS</span>
+            <span class="proj-tag">JavaScript</span><span class="proj-tag">Responsive UI</span>
+          </div>
+        </div>
+
+        <!-- CodeAlpha -->
+        <div class="internship-block glass-card reveal" id="internCodealpha">
+          <div class="intern-header">
+            <div class="intern-logo codealpha"><i class="ri-code-box-line"></i></div>
+            <div>
+              <h3>CodeAlpha</h3>
+              <span class="intern-role">Python Programmer Intern</span>
+            </div>
+            <span class="internship-badge python">Python</span>
+          </div>
+          <div class="intern-meta-row">
+            <span><i class="ri-calendar-line"></i> 2025</span>
+            <span><i class="ri-folder-line"></i> Repo: CodeAlpha_PythonProjects</span>
+          </div>
+          <ul class="intern-list">
+            <li><i class="ri-check-line"></i> Built Hangman Game in Python</li>
+            <li><i class="ri-check-line"></i> Built Stock Portfolio Tracker</li>
+            <li><i class="ri-check-line"></i> Built Rule-based Chatbot</li>
+            <li><i class="ri-check-line"></i> Uploaded all projects to GitHub</li>
+          </ul>
+          <div class="intern-tags">
+            <span class="proj-tag">Python</span><span class="proj-tag">File Handling</span>
+            <span class="proj-tag">OOP</span><span class="proj-tag">GitHub</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificate Display -->
+      <div class="certificate-display reveal" id="certDisplay">
+        <div class="cert-title-row">
+          <i class="ri-shield-check-line"></i>
+          <h3>Internship Completion Certificate</h3>
+          <span class="cert-verified">MSME Registered · ISO 9001:2015 Certified</span>
+        </div>
+        <div class="cert-wrap glass-card">
+          <img src="assets/images/certificate.jpg" alt="QuadNite Systems Certificate"
+            class="cert-image"
+            onerror="this.style.display='none'; document.getElementById('certPH').style.display='flex'"/>
+          <div class="cert-placeholder" id="certPH">
+            <i class="ri-file-paper-2-line"></i>
+            <span>Save your certificate as: <code>assets/images/certificate.jpg</code></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS SECTION -->
+  <section class="section achievements-section" id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Milestones & Recognition</span>
+        <h2 class="section-title">My <span class="gradient-text">Achievements</span></h2>
+      </div>
+
+      <!-- Top stats strip -->
+      <div class="achievement-stats reveal" id="achStats">
+        <div class="ach-stat glass-card">
+          <span class="ach-num gradient-text">99</span>
+          <span class="ach-label">CS Score in Class 12</span>
+        </div>
+        <div class="ach-stat glass-card">
+          <span class="ach-num gradient-text">93.2%</span>
+          <span class="ach-label">Class 12 CBSE</span>
+        </div>
+        <div class="ach-stat glass-card">
+          <span class="ach-num gradient-text">9.98</span>
+          <span class="ach-label">B.Tech SGPA Sem 1</span>
+        </div>
+        <div class="ach-stat glass-card">
+          <span class="ach-num gradient-text">91.96</span>
+          <span class="ach-label">JEE Main Percentile</span>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE ACCORDION TIMELINE -->
+      <div class="timeline" id="achTimeline">
+
+        <!-- 2026 Quadnite -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="ri-trophy-line"></i></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-year">2026</span>
+            <h3>Frontend Developer Internship — QuadNite Systems</h3>
+            <p>Completed a certified Frontend Developer Internship at QuadNite Systems, Jaipur. Earned a QR-verified certificate. (Click to expand)</p>
+            <span class="timeline-tag">Professional</span>
+            
+            <div class="timeline-detail">
+              <ul class="timeline-detail-list">
+                <li><i class="ri-check-line"></i> <strong>Skills:</strong> Responsive HTML5 layout, custom CSS transition rules, JS event systems.</li>
+                <li><i class="ri-check-line"></i> <strong>Role:</strong> Created interactive user panels and optimized rendering layouts.</li>
+                <li><i class="ri-check-line"></i> <strong>Credential:</strong> ID: QNS26-153-ETE.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hackathons -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="ri-rocket-line"></i></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-year">2025–26</span>
+            <h3>4 Hackathons Participated</h3>
+            <p>Competed in CodeFista 4.0, AESTRA ALPHA Cybrathon 2K25, Smart India Hackathon (SIH). (Click to expand)</p>
+            <span class="timeline-tag">Competition</span>
+            
+            <div class="timeline-detail">
+              <ul class="timeline-detail-list">
+                <li><i class="ri-check-line"></i> <strong>Smart India Hackathon:</strong> Worked on solving government-identified utility problems.</li>
+                <li><i class="ri-check-line"></i> <strong>CodeFista 4.0:</strong> GIT campus hackathon. Developed UI prototypes in 24 hours.</li>
+                <li><i class="ri-check-line"></i> <strong>Aestra Alpha:</strong> Gyan Vihar University. Pitching coding frameworks.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- SGPA Sem 1 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="ri-medal-2-line"></i></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-year">2025</span>
+            <h3>9.98 SGPA — First Semester B.Tech</h3>
+            <p>Achieved a near-perfect 9.98 SGPA in the very first semester of B.Tech CSE at Global Institute of Technology, Jaipur. (Click to expand)</p>
+            <span class="timeline-tag">Academic</span>
+            
+            <div class="timeline-detail">
+              <ul class="timeline-detail-list">
+                <li><i class="ri-check-line"></i> Ranked top among Computer Science students.</li>
+                <li><i class="ri-check-line"></i> Direct grade O (Outstanding) in Mathematics, Python Programming, and Engineering Physics.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- JEE Main -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="ri-bar-chart-line"></i></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-year">2025</span>
+            <h3>JEE Main — 91.96 Percentile</h3>
+            <p>Cracked JEE Main 2025 with a 91.96 percentile, proving national-level problem solving logic. (Click to expand)</p>
+            <span class="timeline-tag">Competitive Exam</span>
+            
+            <div class="timeline-detail">
+              <ul class="timeline-detail-list">
+                <li><i class="ri-check-line"></i> Solid foundation in advanced math concepts and logic trees.</li>
+                <li><i class="ri-check-line"></i> Cleared highly competitive engineering entrances with self-preparation.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- School Topper -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="ri-star-line"></i></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-year">2024</span>
+            <h3>School Topper — 93.2% CBSE Class 12</h3>
+            <p>Topped school in Class 12. Scored 99/100 in Computer Science and 95 in Mathematics. (Click to expand)</p>
+            <span class="timeline-tag">Academic</span>
+            
+            <div class="timeline-detail">
+              <ul class="timeline-detail-list">
+                <li><i class="ri-check-line"></i> <strong>CS Score:</strong> 99/100 (Topics: Python basics, file structures, MySQL databases).</li>
+                <li><i class="ri-check-line"></i> Awarded for academic excellence by the school administration.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Business Blasters -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="ri-store-line"></i></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-year">2023</span>
+            <h3>Business Blasters — District Level</h3>
+            <p>Reached district level with a Solar Dryer project. (Click to expand)</p>
+            <span class="timeline-tag">Entrepreneurship</span>
+            
+            <div class="timeline-detail">
+              <ul class="timeline-detail-list">
+                <li><i class="ri-check-line"></i> <strong>Role:</strong> Designed market pitches and business proposals.</li>
+                <li><i class="ri-check-line"></i> Learned team management, financial budgeting, and product validation.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE RIDDLE / EASTER EGG SECTION -->
+  <section class="section quiz-section" id="quiz">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i class="ri-brain-line"></i> CS Quiz</span>
+        <h2 class="section-title">Solve the <span class="gradient-text">Riddle</span></h2>
+      </div>
+
+      <div class="quiz-wrapper reveal" id="quizWrapper">
+        <div class="quiz-window glass-card">
+          <div class="quiz-header">
+            <i class="ri-shield-flash-line"></i>
+            <h3>Python Quiz</h3>
+            <span class="quiz-badge">Unlock Matrix Digital Rain</span>
+          </div>
+          <div class="quiz-body">
+            <div class="quiz-question">What is the correct syntax to create a dictionary in Python?</div>
+            <div class="quiz-code-block">
+# Find the valid statement to declare dictionary 'profile'
+# We want to associate key "name" with value "Pragati"
+            </div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-option="a">
+                <i class="ri-checkbox-blank-circle-line"></i>
+                <code>profile = { "name": "Pragati" }</code>
+              </button>
+              <button class="quiz-option" data-option="b">
+                <i class="ri-checkbox-blank-circle-line"></i>
+                <code>profile = [ "name": "Pragati" ]</code>
+              </button>
+              <button class="quiz-option" data-option="c">
+                <i class="ri-checkbox-blank-circle-line"></i>
+                <code>profile = ( "name": "Pragati" )</code>
+              </button>
+              <button class="quiz-option" data-option="d">
+                <i class="ri-checkbox-blank-circle-line"></i>
+                <code>profile = { "name" => "Pragati" }</code>
+              </button>
+            </div>
+            <div class="quiz-feedback" id="quizFeedback"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONNECT SECTION -->
+  <section class="section connect-section" id="connect">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Find me online</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+      </div>
+      <div class="social-cards reveal">
+        <a href="https://github.com/pragatiacharya357-crypto" target="_blank" class="social-card glass-card github-card" id="cardGithub">
+          <i class="ri-github-fill"></i>
+          <h3>GitHub</h3>
+          <p>@pragatiacharya357-crypto</p>
+          <span class="social-cta">View Code <i class="ri-arrow-right-line"></i></span>
+        </a>
+        <a href="https://www.linkedin.com/in/pragati-acharya-067b14342" target="_blank" class="social-card glass-card linkedin-card" id="cardLinkedin">
+          <i class="ri-linkedin-box-fill"></i>
+          <h3>LinkedIn</h3>
+          <p>pragati-acharya-067b14342</p>
+          <span class="social-cta">Connect <i class="ri-arrow-right-line"></i></span>
+        </a>
+        <div class="social-card glass-card email-card" id="cardEmail">
+          <i class="ri-mail-fill"></i>
+          <h3>Email</h3>
+          <p>pragatiacharya357@gmail.com</p>
+          <span class="social-cta">Copy Email <i class="ri-arrow-right-line"></i></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get in touch</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <h3>Let's build something together</h3>
+          <p>Have an internship opportunity, a project idea, or just want to say hi?
+          I'm always open to new opportunities and conversations. Let's connect!</p>
+          <div class="contact-info-list" id="contactInfoList">
+            <div class="contact-info-item" style="cursor: pointer;" id="contactCopyEmail">
+              <div class="contact-icon"><i class="ri-mail-line"></i></div>
+              <span>pragatiacharya357@gmail.com</span>
+            </div>
+            <div class="contact-info-item" style="cursor: pointer;" id="contactCopyPhone">
+              <div class="contact-icon"><i class="ri-phone-line"></i></div>
+              <span>+91 82876 61525</span>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon"><i class="ri-map-pin-line"></i></div>
+              <span>Jaipur, Rajasthan, India</span>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon"><i class="ri-time-line"></i></div>
+              <span>Available for internships &amp; projects</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right reveal">
+          <form class="contact-form glass-card" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="e.g. Rahul Sharma" required/>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" placeholder="rahul@example.com" required/>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Internship opportunity / Collaboration"/>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="btnSubmitForm">
+              <i class="ri-send-plane-line"></i> Send Message
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="ri-check-circle-line"></i> Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="nav-logo">Pragati<span>.</span></span>
+          <p>Frontend Developer · Python Programmer · B.Tech CSE</p>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#terminal">Terminal</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#internship">Internship</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://github.com/pragatiacharya357-crypto" target="_blank" aria-label="GitHub"><i class="ri-github-line"></i></a>
+          <a href="https://www.linkedin.com/in/pragati-acharya-067b14342" target="_blank" aria-label="LinkedIn"><i class="ri-linkedin-line"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Pragati Acharya · Designed &amp; built with ❤️ in Jaipur</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="ri-arrow-up-line"></i>
+  </button>
+
+  <!-- DYNAMIC PROJECT DETAIL MODALS OVERLAY -->
+  <div class="project-modal" id="projectModal">
+    <div class="modal-content glass-card">
+      <button class="modal-close" id="modalClose" aria-label="Close modal"><i class="ri-close-line"></i></button>
+      <div class="modal-grid" id="modalGrid">
+        <div class="modal-visual-side" id="modalVisual">
+          <!-- pure CSS mockup injected here by JS -->
+        </div>
+        <div class="modal-text-side">
+          <h3 class="modal-title" id="modalTitle">Project Title</h3>
+          <p class="modal-desc" id="modalDesc">Detailed description...</p>
+          <div class="modal-specs-title">Features</div>
+          <ul class="modal-features" id="modalFeatures">
+            <!-- features injected here by JS -->
+          </ul>
+          <div class="project-footer" style="border: none; padding: 0; margin-top: 15px;">
+            <a href="https://github.com/pragatiacharya357-crypto" target="_blank" class="btn btn-sm btn-primary" id="modalGithubLink">
+              <i class="ri-github-line"></i> GitHub Repo
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container" id="toastContainer"></div>   
+
+  <!-- THEME CIRCULAR CLIP-PATH TRANSITION CANVAS -->
+  <canvas id="theme-transition-canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
